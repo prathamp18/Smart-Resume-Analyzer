@@ -85,59 +85,8 @@ By analyzing resume content and job descriptions, it highlights **missing skills
 
 > ⚠️ This project is still in early development — setup steps will evolve as components are finalized.
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/your-username/smart-resume-analyzer.git
-cd smart-resume-analyzer
-
-2. Backend Setup
-bash
-cd backend
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-uvicorn main:app --reload
-
-3. Frontend Setup
-bash
-cd frontend
-npm install
-npm run dev
-
-4. Open in Browser
-Visit:
-👉 http://localhost:5173 (Frontend)
-👉 http://127.0.0.1:8000/docs (FastAPI docs)
-
-📅 Development Roadmap
- Basic project structure
- Resume parsing prototype (PDF)
- NLP pipeline with spaCy
- Job description comparison engine
- Frontend integration
- Docker containerization
- Deployment to cloud platform
-
-📊 Example (Concept Output)
-
-Input:
-Resume: John_Doe_Resume.pdf
-Job Description: "Looking for a Data Analyst with Python, SQL, and Tableau experience."
-
-Output:
-Match Score: 78%
-Missing Keywords: ['Tableau', 'Data Visualization']
-Suggested Improvements: Add a section describing Tableau dashboard projects.
-
-🤝 Collaboration
-This project is open to collaboration!
-If you’re interested in NLP, resume parsing, or frontend integration, feel free to open a PR or issue.
 
 🧑‍💻 Author
-Your Name
-📧 your.email@example.com
-🌐 your-portfolio-link.com
+Pratham Patel
 
----
 
-Would you like me to **add a “Project Architecture Diagram (Mermaid)”** and a **sample folder structure** (like `backend/`, `frontend/`, `models/`) section to make the README look even more professional and GitHub-portfolio-ready?
